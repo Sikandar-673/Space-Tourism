@@ -1,0 +1,821 @@
+/* ==========================
+   GOOGLE FONTS
+========================== */
+@import url('https://fonts.googleapis.com/css2?family=Bellefair&family=Barlow:wght@300;400;700&family=Barlow+Condensed:wght@400;700&display=swap');
+
+/* ==========================
+   RESET
+========================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Barlow',sans-serif;
+    color:#fff;
+    min-height:100vh;
+}
+
+/* ==========================
+   HOME BACKGROUND
+========================== */
+body.home{
+    background:linear-gradient(
+        rgba(5,10,35,.75),
+        rgba(5,10,35,.75)
+    ),
+    url("images/bg.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+/* ==========================
+   HEADER
+========================== */
+.header{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:30px 60px;
+}
+
+.logo{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#ffffff;
+    color:#001845;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* Line */
+
+.line{
+    flex:1;
+    height:1px;
+    background:rgba(255,255,255,.2);
+    margin:0 40px;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+.navbar{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    padding:25px 45px;
+    border-radius:12px;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    gap:35px;
+}
+
+.navbar a{
+    text-decoration:none;
+    color:#ffffff;
+    font-family:'Barlow Condensed',sans-serif;
+    letter-spacing:2px;
+    font-size:16px;
+    padding-bottom:8px;
+    transition:.3s;
+}
+
+.navbar a span{
+    font-weight:bold;
+    margin-right:8px;
+}
+
+.navbar a:hover,
+.navbar a.active{
+    border-bottom:3px solid white;
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+    width:90%;
+    max-width:1300px;
+    margin:100px auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:80px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h5{
+    font-family:'Barlow Condensed',sans-serif;
+    letter-spacing:5px;
+    color:#D0D6F9;
+    font-size:24px;
+}
+
+.hero-text h1{
+    font-family:'Bellefair',serif;
+    font-size:170px;
+    margin:20px 0;
+    font-weight:400;
+}
+
+.hero-text p{
+    max-width:540px;
+    color:#D0D6F9;
+    line-height:1.9;
+    font-size:18px;
+}
+
+/* ==========================
+   EXPLORE BUTTON
+========================== */
+
+.hero-button{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.explore-btn{
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    background:#ffffff;
+    color:#0B0D17;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-decoration:none;
+
+    font-family:'Bellefair',serif;
+    font-size:32px;
+    letter-spacing:2px;
+
+    transition:.4s;
+}
+
+.explore-btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 70px rgba(255,255,255,.35);
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media(max-width:992px){
+
+.header{
+    flex-direction:column;
+    gap:25px;
+    padding:25px;
+}
+
+.line{
+    display:none;
+}
+
+.navbar ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+    margin-top:60px;
+}
+
+.hero-text h1{
+    font-size:120px;
+}
+
+.hero-text p{
+    margin:auto;
+}
+
+.explore-btn{
+    width:200px;
+    height:200px;
+    margin-top:20px;
+}
+
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:576px){
+
+.header{
+    padding:20px;
+}
+
+.navbar{
+    width:100%;
+    padding:20px;
+}
+
+.navbar ul{
+    flex-direction:column;
+    gap:20px;
+    text-align:center;
+}
+
+.hero{
+    width:90%;
+    gap:50px;
+}
+
+.hero-text h5{
+    font-size:16px;
+    letter-spacing:3px;
+}
+
+.hero-text h1{
+    font-size:80px;
+}
+
+.hero-text p{
+    font-size:16px;
+}
+
+.explore-btn{
+    width:160px;
+    height:160px;
+    font-size:24px;
+}
+
+}
+
+/* ==========================================
+   DESTINATION PAGE
+========================================== */
+
+body.destination{
+    background:linear-gradient(
+        rgba(5,10,35,.78),
+        rgba(5,10,35,.78)
+    ),
+    url("images/bg\ 2.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    min-height:100vh;
+}
+
+/* Main Container */
+
+.destination-section{
+    width:90%;
+    max-width:1200px;
+    margin:70px auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:80px;
+}
+
+/* Left Side */
+
+.destination-image{
+    flex:1;
+    text-align:center;
+}
+
+.destination-image img{
+    width:420px;
+    max-width:100%;
+    transition:.5s;
+}
+
+.destination-image img:hover{
+    transform:rotate(10deg) scale(1.05);
+}
+
+/* Right Side */
+
+.destination-content{
+    flex:1;
+}
+
+.destination-content h5{
+    font-family:'Barlow Condensed',sans-serif;
+    font-size:28px;
+    letter-spacing:4px;
+    color:#D0D6F9;
+    margin-bottom:20px;
+}
+
+.destination-nav{
+    display:flex;
+    gap:30px;
+    margin-bottom:30px;
+}
+
+.destination-nav a{
+    text-decoration:none;
+    color:#D0D6F9;
+    font-family:'Barlow Condensed',sans-serif;
+    letter-spacing:2px;
+    padding-bottom:8px;
+    transition:.3s;
+}
+
+.destination-nav a:hover,
+.destination-nav a.active{
+    border-bottom:3px solid white;
+    color:#fff;
+}
+
+.destination-content h1{
+    font-family:'Bellefair',serif;
+    font-size:110px;
+    font-weight:400;
+    margin-bottom:20px;
+}
+
+.destination-content p{
+    color:#D0D6F9;
+    line-height:1.8;
+    font-size:18px;
+    max-width:520px;
+}
+
+.destination-content hr{
+    border:none;
+    height:1px;
+    background:rgba(255,255,255,.2);
+    margin:40px 0;
+}
+
+/* Info */
+
+.destination-info{
+    display:flex;
+    gap:80px;
+}
+
+.info-box h6{
+    font-family:'Barlow Condensed',sans-serif;
+    color:#D0D6F9;
+    letter-spacing:2px;
+    margin-bottom:12px;
+    font-size:14px;
+}
+
+.info-box h3{
+    font-family:'Bellefair',serif;
+    font-size:30px;
+    font-weight:400;
+}
+
+/* Tablet */
+
+@media(max-width:992px){
+
+.destination-section{
+flex-direction:column;
+text-align:center;
+}
+
+.destination-nav{
+justify-content:center;
+}
+
+.destination-content p{
+margin:auto;
+}
+
+.destination-info{
+justify-content:center;
+}
+
+.destination-content h1{
+font-size:80px;
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:576px){
+
+.destination-section{
+margin-top:40px;
+}
+
+.destination-image img{
+width:250px;
+}
+
+.destination-nav{
+flex-wrap:wrap;
+justify-content:center;
+gap:18px;
+}
+
+.destination-content h5{
+font-size:18px;
+}
+
+.destination-content h1{
+font-size:60px;
+}
+
+.destination-content p{
+font-size:16px;
+}
+
+.destination-info{
+flex-direction:column;
+gap:30px;
+}
+
+}
+
+/* ==========================================
+   CREW PAGE
+========================================== */
+
+body.crew{
+    background:linear-gradient(
+        rgba(5,10,35,.80),
+        rgba(5,10,35,.80)
+    ),
+    url("images/bg\ 3.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    min-height:100vh;
+}
+
+/* Crew Container */
+
+.crew-section{
+    width:90%;
+    max-width:1200px;
+    margin:70px auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:80px;
+}
+
+/* Left Side */
+
+.crew-content{
+    flex:1;
+}
+
+.crew-content h5{
+    font-family:'Barlow Condensed',sans-serif;
+    color:#D0D6F9;
+    font-size:24px;
+    letter-spacing:4px;
+    margin-bottom:50px;
+}
+
+.crew-content h3{
+    font-family:'Bellefair',serif;
+    font-size:34px;
+    color:rgba(255,255,255,.5);
+    font-weight:400;
+    margin-bottom:20px;
+}
+
+.crew-content h1{
+    font-family:'Bellefair',serif;
+    font-size:64px;
+    font-weight:400;
+    margin-bottom:25px;
+}
+
+.crew-content p{
+    max-width:550px;
+    color:#D0D6F9;
+    line-height:1.9;
+    font-size:18px;
+}
+
+/* Right Side */
+
+.crew-image{
+    flex:1;
+    text-align:center;
+}
+
+.crew-image img{
+    width:420px;
+    max-width:100%;
+    transition:.5s;
+}
+
+.crew-image img:hover{
+    transform:scale(1.05);
+}
+
+/* Crew Dots */
+
+.crew-dots{
+    display:flex;
+    gap:18px;
+    margin-top:60px;
+}
+
+.crew-dots span{
+    width:15px;
+    height:15px;
+    border-radius:50%;
+    background:rgba(255,255,255,.3);
+    cursor:pointer;
+    transition:.3s;
+}
+
+.crew-dots span:hover,
+.crew-dots .active{
+    background:#fff;
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media(max-width:992px){
+
+.crew-section{
+flex-direction:column;
+text-align:center;
+}
+
+.crew-content p{
+margin:auto;
+}
+
+.crew-dots{
+justify-content:center;
+}
+
+.crew-content h1{
+font-size:48px;
+}
+
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:576px){
+
+.crew-section{
+margin-top:40px;
+gap:40px;
+}
+
+.crew-content h5{
+font-size:18px;
+
+}
+
+.crew-content h3{
+font-size:24px;
+
+}
+
+.crew-content h1{
+font-size:36px;
+}
+
+.crew-content p{
+font-size:16px;
+}
+
+.crew-image img{
+width:260px;
+}
+}
+
+/* ==========================================
+   TECHNOLOGY PAGE
+========================================== */
+
+body.technology{
+    background: linear-gradient(rgba(5,10,35,.8), rgba(5,10,35,.8)),
+    url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1Hc0n4Jn2eNLHwthEBguzPWydebLYbtrnPXwpW0CVYA&s=10");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+/* Technology Section */
+
+.technology-section{
+    width:90%;
+    max-width:1300px;
+    margin:70px auto;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+}
+
+/* Left Numbers */
+
+.technology-number{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.number{
+    width:80px;
+    height:80px;
+    border:2px solid rgba(255,255,255,.3);
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:32px;
+    font-family:'Bellefair',serif;
+
+    cursor:pointer;
+    transition:.3s;
+}
+
+.number:hover,
+.number.active{
+    background:#fff;
+    color:#0B0D17;
+    border-color:#fff;
+}
+
+/* Content */
+
+.technology-content{
+    flex:1;
+}
+
+.technology-content h5{
+    font-family:'Barlow Condensed',sans-serif;
+    letter-spacing:4px;
+    color:#D0D6F9;
+    margin-bottom:20px;
+}
+
+.technology-content h4{
+    font-family:'Bellefair',serif;
+    color:rgba(255,255,255,.5);
+    font-size:28px;
+    font-weight:400;
+    margin-bottom:15px;
+}
+
+.technology-content h1{
+    font-family:'Bellefair',serif;
+    font-size:64px;
+    font-weight:400;
+    margin-bottom:25px;
+}
+
+.technology-content p{
+    max-width:550px;
+    line-height:1.8;
+    color:#D0D6F9;
+    font-size:18px;
+}
+
+/* Image */
+
+.technology-image{
+    flex:1;
+    text-align:right;
+}
+
+.technology-image img{
+    width:100%;
+    max-width:500px;
+    border-radius:15px;
+    transition:.4s;
+}
+
+.technology-image img:hover{
+    transform:scale(1.03);
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:992px){
+
+.technology-section{
+    flex-direction:column;
+    text-align:center;
+}
+
+.technology-number{
+    flex-direction:row;
+}
+
+.technology-content p{
+    margin:auto;
+}
+
+.technology-image{
+    text-align:center;
+}
+
+.technology-content h1{
+    font-size:48px;
+}
+
+}
+
+@media(max-width:576px){
+
+.technology-number{
+    gap:15px;
+}
+
+.number{
+    width:60px;
+    height:60px;
+    font-size:24px;
+}
+
+.technology-content h5{
+    font-size:16px;
+}
+
+.technology-content h4{
+    font-size:22px;
+}
+
+.technology-content h1{
+    font-size:34px;
+}
+
+.technology-content p{
+    font-size:16px;
+}
+
+.technology-image img{
+    max-width:300px;
+}
+
+}
+
+/* ==========================
+   SCROLLBAR
+========================== */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#001d3d;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#4cc9f0;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#90e0ef;
+}
